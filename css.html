@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Notes Portal</title>
+ <style>
+  body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f6f9;
+  color: #333;
+}
+
+header {
+  background: #004080;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+main {
+  padding: 20px;
+}
+
+.selector {
+  margin-bottom: 20px;
+}
+
+label {
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+select {
+  padding: 5px;
+  font-size: 16px;
+}
+
+#notesSection {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#notesList {
+  list-style: none;
+  padding: 0;
+}
+
+#notesList li {
+  margin: 10px 0;
+}
+
+#notesList a {
+  text-decoration: none;
+  color: #004080;
+  font-weight: bold;
+}
+
+#notesList a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  text-align: center;
+  background: #004080;
+  color: white;
+  padding: 10px;
+  margin-top: 20px;
+}
+
+ </style>
+</head>
+<body>
+  <header>
+    <h1>📘 College Notes Portal</h1>
+    <p>Download notes for all departments and years</p>
+  </header>
+
+  <main>
+    <section class="selector">
+      <label for="deptSelect">Select Department:</label>
+      <select id="deptSelect">
+        <option value="cse">Computer Science Engineering</option>
+        <option value="it">Information Technology</option>
+        <option value="mech">Mechanical Engineering</option>
+        <option value="ece">Electronics & Computer Engineering</option>
+      </select>
+
+      <label for="yearSelect">Select Year:</label>
+      <select id="yearSelect">
+        <option value="1">1st Year</option>
+        <option value="2">2nd Year</option>
+        <option value="3">3rd Year</option>
+        <option value="4">4th Year</option>
+      </select>
+    </section>
+
+    <section id="notesSection">
+      <h2>Available Notes</h2>
+     <select name="select-links" onchange="window.location.href=this.value">
+  <option value="">Select a page</option>
+  <option value="https://www.geeksforgeeks.org/operating-systems/introduction-of-operating-system-set-1/">os unit -1</option>
+  <option value="file:///C:/Users/pravi/Downloads/unit%201%20OS.pdf">MDN Web Docs</option>
+  <option >W3Schools</option>
+</select>
+
+      <ul id="notesList"></ul>
+    </section>
+  </main>
+  
+
+  <footer>
+    <p>&copy; 2026 College Notes App</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
